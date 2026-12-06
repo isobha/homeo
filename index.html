@@ -30,26 +30,207 @@
 						<div class="inner">
 							<p>  </p> 
 							<h1>Krishna Homeo Health Care</h1>
-							<p> 
-								1990 ──(●)──▶ Career Begins in Cherukupalli
-								   │             Assistant doctor under Dr. Vara Prasad (MS General Surgeon)
-								   │             at Vanaja Ramachandra Nursing Home.
-								   │
-								  1992 ──(●)──▶ First Homeo Clinic in Tenali
-								   │             Opened independent practice; served local community for 15 years.
-								   │
-								 1990s– ──(●)──▶ Hospital & Rural Healthcare Service
-								 2000s           • Collaborated with Dr. Vedamani (Gynaecologist) in Rajahmundry.
-								   │             • Duty doctor in Gynaecology & Obstetrics at Chaitanya Praja 
-								   │               Vydyasala Hospital (20+ deliveries & high daily OP volume).
-								   │             • Partnered with NGOs on public health & rural patient care.
-								   │
-								  2006 ──(●)──▶ Krishna Homeo Health Care — Vijayawada
-								   │             Established practice in Vijayawada, bringing decades of clinical
-								   ▼             and obstetrics experience to patients.
-								 Present
-							</p>
-							
+							<!-- Krishna Homeo Health Care — Interactive Timeline -->
+<style>
+  .khhc-timeline-wrap {
+    margin: 1.5rem 0 2.25rem 0;
+    max-width: 820px;
+  }
+
+  .khhc-subtitle {
+    color: rgba(255, 255, 255, 0.85) !important;
+    font-size: 1.05rem;
+    margin-bottom: 1.75rem !important;
+  }
+
+  .khhc-timeline {
+    position: relative;
+    padding-left: 2.75rem;
+    margin-left: 0.5rem;
+  }
+
+  /* Vertical connecting line */
+  .khhc-timeline::before {
+    content: "";
+    position: absolute;
+    left: 11px;
+    top: 8px;
+    bottom: 8px;
+    width: 2px;
+    background: rgba(255, 255, 255, 0.28);
+  }
+
+  .khhc-item {
+    position: relative;
+    margin-bottom: 1.15rem;
+    padding: 1rem 1.25rem;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    cursor: pointer;
+    transition: all 0.25s ease;
+  }
+
+  .khhc-item:hover,
+  .khhc-item.active {
+    background: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.55);
+    transform: translateX(4px);
+  }
+
+  /* Round "bulge" node on the timeline */
+  .khhc-node {
+    position: absolute;
+    left: -2.75rem;
+    top: 1.15rem;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #5e42a6;
+    border: 3px solid rgba(255, 255, 255, 0.65);
+    box-shadow: 0 0 0 4px rgba(94, 66, 166, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.25s ease;
+  }
+
+  .khhc-node::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #ffffff;
+    opacity: 0.75;
+    transition: transform 0.25s ease;
+  }
+
+  .khhc-item:hover .khhc-node,
+  .khhc-item.active .khhc-node {
+    background: #ffffff;
+    border-color: #ffffff;
+    box-shadow: 0 0 14px rgba(255, 255, 255, 0.75);
+    transform: scale(1.15);
+  }
+
+  .khhc-item:hover .khhc-node::after,
+  .khhc-item.active .khhc-node::after {
+    background: #5e42a6;
+    opacity: 1;
+  }
+
+  .khhc-header {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+  }
+
+  .khhc-year {
+    display: inline-block;
+    padding: 0.2rem 0.75rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #5e42a6;
+    background: #ffffff;
+    border-radius: 999px;
+    line-height: 1.4;
+  }
+
+  .khhc-title {
+    margin: 0 !important;
+    font-size: 1.05rem !important;
+    font-weight: 600;
+    color: #ffffff !important;
+    letter-spacing: 0.01em;
+  }
+
+  .khhc-desc {
+    margin: 0.6rem 0 0 0 !important;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.88) !important;
+  }
+
+  .khhc-desc ul {
+    margin: 0.4rem 0 0 1.1rem !important;
+    padding: 0 !important;
+  }
+
+  .khhc-desc li {
+    margin-bottom: 0.25rem;
+    padding-left: 0 !important;
+  }
+</style>
+
+<div class="khhc-timeline-wrap">
+  <p class="khhc-subtitle">
+    <strong>Dr. D. Sobha Devi</strong> — Homoeopathy Physician with 30+ Years of Clinical & Hospital Experience
+  </p>
+
+  <div class="khhc-timeline">
+    <!-- 1990 -->
+    <div class="khhc-item active" onclick="selectMilestone(this)">
+      <span class="khhc-node"></span>
+      <div class="khhc-header">
+        <span class="khhc-year">1990</span>
+        <h3 class="khhc-title">Career Begins — Cherukupalli</h3>
+      </div>
+      <p class="khhc-desc">
+        Started medical career as an Assistant Doctor under the guidance of <strong>Dr. Vara Prasad</strong> (MS General Surgeon) at Vanaja Ramachandra Nursing Home, Cherukupalli.
+      </p>
+    </div>
+
+    <!-- 1992 -->
+    <div class="khhc-item" onclick="selectMilestone(this)">
+      <span class="khhc-node"></span>
+      <div class="khhc-header">
+        <span class="khhc-year">1992</span>
+        <h3 class="khhc-title">First Homoeo Clinic — Tenali</h3>
+      </div>
+      <p class="khhc-desc">
+        Opened her first independent homoeopathy clinic in Tenali and served the local community with dedicated care for 15 years.
+      </p>
+    </div>
+
+    <!-- Hospital & Rural Service -->
+    <div class="khhc-item" onclick="selectMilestone(this)">
+      <span class="khhc-node"></span>
+      <div class="khhc-header">
+        <span class="khhc-year">1990s – 2000s</span>
+        <h3 class="khhc-title">Hospital, Obstetrics & Rural Healthcare</h3>
+      </div>
+      <div class="khhc-desc">
+        <ul>
+          <li>Collaborated with one of the largest hospitals run by <strong>Dr. Vedamani</strong> (Gynaecologist) in Rajahmundry.</li>
+          <li>Served in the Gynaecology & Obstetrics wing as a Duty Doctor at <strong>Chaitanya Praja Vydyasala Hospital</strong>, handling 20+ deliveries and numerous outpatient (OP) cases daily.</li>
+          <li>Partnered with NGOs on public health initiatives, treating patients from rural and village backgrounds.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 2006 - Present -->
+    <div class="khhc-item" onclick="selectMilestone(this)">
+      <span class="khhc-node"></span>
+      <div class="khhc-header">
+        <span class="khhc-year">2006 – Present</span>
+        <h3 class="khhc-title">Krishna Homeo Health Care — Vijayawada</h3>
+      </div>
+      <p class="khhc-desc">
+        Offering over three decades of clinical expertise in Vijayawada—specializing in asthma, chronic skin conditions, hormonal disorders, PCOD, and infertility.
+      </p>
+    </div>
+  </div>
+</div>
+
+<script>
+  function selectMilestone(el) {
+    document.querySelectorAll('.khhc-item').forEach(item => item.classList.remove('active'));
+    el.classList.add('active');
+  }
+</script>	
 							<ul class="actions">
 								<li><a href="#Speciality" class="button scrolly"> Know more</a></li>
 							</ul>
